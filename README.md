@@ -1,2 +1,2 @@
 # Ruggine
-E' possibile consultare la documentazione relativa all'applicazione all'interno della cartella "Moduli"
+You can consult the documentation relating to the application inside the "Manuali" folder
